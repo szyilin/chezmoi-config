@@ -71,9 +71,6 @@
       },
       "homebrew-app": {
         "default": true
-      },
-      "macshot": {
-        "default": true
       }
     },
     "ignore": {
